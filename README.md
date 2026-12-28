@@ -1,2 +1,2 @@
-# ezan-saati-guncelleme
-Ezan Saati programının yayınlanan sürümleri
+# saat-guncelleme
+Saat programının yayınlanan sürümleri
